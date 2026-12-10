@@ -1,0 +1,19 @@
+# Downloaded papers: keep local, don't redistribute in a public repo
+literature/papers/**/*.pdf
+
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Data
+data/raw/
+*.tif
+*.nc
+
+# OS / secrets
+.DS_Store
+.env
+.claude/settings.local.json
